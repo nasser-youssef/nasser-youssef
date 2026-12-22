@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="How I test: design, automate, verify">
+<defs>
+  <linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="200" y1="0" x2="1000" y2="0">
+    <stop offset="0%" stop-color="#00E5FF"/><stop offset="50%" stop-color="#A855F7"/><stop offset="100%" stop-color="#FF2D95"/>
+  </linearGradient>
+</defs>
+<path d="M200 170H1000" stroke="url(#fg)" stroke-width="3" stroke-dasharray="14 12" opacity="0.9">
+  <animate attributeName="stroke-dashoffset" values="0;-260" dur="6s" repeatCount="indefinite"/>
+</path>
+<circle r="7" fill="#7CFF6B"><animateMotion dur="5s" repeatCount="indefinite" path="M200 170H1000"/></circle>
+<circle r="6" fill="#FFB020"><animateMotion dur="5s" begin="2.5s" repeatCount="indefinite" path="M200 170H1000"/></circle>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle" font-weight="700">
+  <g transform="translate(200,170)">
+    <circle r="72" fill="#0A0E14" stroke="#00E5FF" stroke-width="3"><animate attributeName="r" values="70;74;70" dur="4s" repeatCount="indefinite"/></circle>
+    <text y="112" font-size="30" letter-spacing="3" fill="#00E5FF">DESIGN</text>
+  </g>
+  <g transform="translate(600,170)">
+    <circle r="72" fill="#0A0E14" stroke="#A855F7" stroke-width="3"><animate attributeName="r" values="74;70;74" dur="4.6s" repeatCount="indefinite"/></circle>
+    <text y="112" font-size="30" letter-spacing="3" fill="#A855F7">AUTOMATE</text>
+  </g>
+  <g transform="translate(1000,170)">
+    <circle r="72" fill="#0A0E14" stroke="#FF2D95" stroke-width="3"><animate attributeName="r" values="70;74;70" dur="5.2s" repeatCount="indefinite"/></circle>
+    <text y="112" font-size="30" letter-spacing="3" fill="#FF2D95">VERIFY</text>
+  </g>
+</g>
+</svg>
