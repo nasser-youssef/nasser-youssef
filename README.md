@@ -18,10 +18,7 @@
   <img src="assets/strip-wine.svg" width="100%" alt="Selenium, pytest, Postman, SQL, MongoDB, Jenkins, GitHub Actions, axe-core, Jira, Python, Java, newman" />
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider.svg">
-  <img src="assets/divider-wine.svg" width="100%" alt="" />
-</picture>
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/icon-whatido.svg">
@@ -43,10 +40,7 @@ I test web applications end to end, manual and automated, and I teach programmin
 </picture>
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-warm.svg">
-  <img src="assets/divider-warm-wine.svg" width="100%" alt="" />
-</picture>
+<img src="assets/divider-warm.svg" width="100%" alt="" />
 
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/icon-stack.svg">
@@ -110,10 +104,7 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
 - **[accessibility-testing](https://github.com/nasser-youssef/accessibility-testing)** - axe-core audit of the Sauce Demo shop in a real browser, gated in CI. 3 pages, 8 violations, 0 serious or critical, CI passing.
 - **[lms-qa-suite](https://github.com/nasser-youssef/lms-qa-suite)** - executed against the live Moodle 5.3 sandbox, named in the README with the date. 26 cases, 11 executed and passing, 15 designed.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider.svg">
-  <img src="assets/divider-wine.svg" width="100%" alt="" />
-</picture>
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <h2><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/icon-teaching.svg">
@@ -130,10 +121,7 @@ University course instructor at **SMART Center** since January 2025, in Ismailia
 
 The approach is the same in every topic: the rules first, one rule to a page, a worked example after each rule, then the problems that make a student use it. I record the walkthroughs so a student who misses a step can go back to that step instead of starting over.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-warm.svg">
-  <img src="assets/divider-warm-wine.svg" width="100%" alt="" />
-</picture>
+<img src="assets/divider-warm.svg" width="100%" alt="" />
 
 <h2>Activity</h2>
 
