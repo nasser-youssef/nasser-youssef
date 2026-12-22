@@ -93,6 +93,26 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
 
 <img src="assets/beam-a.svg" width="100%" alt="" />
 
+<img src="assets/beam-b.svg" width="100%" alt="" />
+
+<h2><img src="assets/icon-stack.svg" width="22" align="center" alt="" /> Range</h2>
+
+<img src="assets/sec-stack.svg" width="100%" alt="" />
+
+What I can take on today, each line with the repository that proves it. Anything without a run behind it is not listed here.
+
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **Manual test design and execution** - plans, cases with expected results, defect reports a developer can act on. [qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio): 20 cases executed, 5 defects.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **Automation with Selenium and pytest** - page objects, headless runs, CI on every push. [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite): 8 tests, green.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **API testing** - Postman collections with field-level assertions, executed by newman. [api-testing-postman](https://github.com/nasser-youssef/api-testing-postman): 12 requests, 29 assertions, 0 failures.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **SQL data validation** - queries that catch what the screen hides. [sql-data-validation](https://github.com/nasser-youssef/sql-data-validation): 8 queries, 8 checks.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **MongoDB data checks** - aggregation pipelines for duplicates, orphans and totals that do not reconcile. [mongodb-data-validation](https://github.com/nasser-youssef/mongodb-data-validation): 8 checks, all passing.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **Java** - JUnit 5 suites on the JDK HTTP client with Jackson mapping. [java-api-test-suite](https://github.com/nasser-youssef/java-api-test-suite): 7 tests, 7 passed.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **Performance and load** - k6 smoke, load and stress scenarios with thresholds set from a measured baseline. [performance-testing-k6](https://github.com/nasser-youssef/performance-testing-k6): 9,177 requests at p95 84 ms, 0% failed.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **Accessibility** - axe-core audits against WCAG rules, gated in CI. [accessibility-testing](https://github.com/nasser-youssef/accessibility-testing): 3 pages, 8 violations, 0 serious.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **Live application QA** - a real hospital system end to end, not a demo store. [hospital-management-qa-suite](https://github.com/nasser-youssef/hospital-management-qa-suite): 17 tests, 2 defects found and reproduced.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **LMS platforms** - Moodle course and user flows. [lms-qa-suite](https://github.com/nasser-youssef/lms-qa-suite): 26 cases, 11 executed and passing.
+- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **CI and tooling** - GitHub Actions running the suites on push, plus Selenium, Postman and newman from the command line.
+
 <h2><img src="assets/icon-teaching.svg" width="22" align="center" alt="" /> Teaching</h2>
 
 <img src="assets/sec-teaching.svg" width="100%" alt="" />
