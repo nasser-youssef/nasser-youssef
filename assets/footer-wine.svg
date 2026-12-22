@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Open to QA engineering roles - nassernaser2418514@gmail.com - Zagazig, Egypt">
+<defs>
+  <linearGradient id="fo" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#3FD8D0"/><stop offset="50%" stop-color="#FFC46B"/><stop offset="100%" stop-color="#FF7A9C"/>
+    <animate attributeName="x1" values="0;0.4;0" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="1;1.4;1" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="149" rx="14" fill="#420C1A" stroke="url(#fo)" stroke-width="2"/>
+<text x="600" y="58" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="5" fill="url(#fo)">OPEN TO QA ENGINEERING ROLES</text>
+<text x="600" y="96" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="26" fill="#FFF3EA">nassernaser2418514@gmail.com</text>
+<text x="600" y="124" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="22" fill="#E3B9C4">Zagazig, Egypt  ·  available for remote and on-site</text>
+<circle cx="120" cy="75" r="4" fill="#3FD8D0"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="1080" cy="75" r="4" fill="#FF7A9C"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>

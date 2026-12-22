@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="icon">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF7A9C"/><stop offset="100%" stop-color="#FFD79A"/></linearGradient></defs>
+<circle cx="32" cy="32" r="27" fill="none" stroke="url(#g)" stroke-width="3" opacity="0.9">
+  <animate attributeName="r" values="25;28;25" dur="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.9;0.45;0.9" dur="4s" repeatCount="indefinite"/>
+</circle>
+<circle cx="32" cy="32" r="33" fill="none" stroke="#FFD79A" stroke-width="1.4">
+  <animate attributeName="r" values="28;33;28" dur="3.2s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0.7;0;0.7" dur="3.2s" repeatCount="indefinite"/>
+</circle>
+<g fill="none" stroke="url(#g)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 24h12l4 5h12v15H18z"/><path d="M18 34h28"/></g>
+</svg>
