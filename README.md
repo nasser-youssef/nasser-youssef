@@ -6,7 +6,6 @@
 
 **ENG Nasser Youssef** - QA Engineer, Automation Tester and University Instructor
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=00E5FF&center=true&vCenter=true&width=560&lines=QA+Engineer;Automation+Tester;University+Instructor" alt="roles" />
 
 </div>
 
@@ -19,6 +18,8 @@
 </div>
 
 <h2><img src="assets/icon-whatido.svg" width="22" align="center" alt="" /> What I do</h2>
+
+<img src="assets/sec-whatido.svg" width="100%" alt="" />
 
 I test web applications end to end, manual and automated, and I teach programming, databases, networking and software engineering at SMART Center. Every claim below ends in a link to the run that backs it.
 
@@ -35,6 +36,8 @@ I test web applications end to end, manual and automated, and I teach programmin
 <img src="assets/divider-warm.svg" width="100%" alt="" />
 
 <h2><img src="assets/icon-stack.svg" width="22" align="center" alt="" /> Stack</h2>
+
+<img src="assets/sec-stack.svg" width="100%" alt="" />
 
 **Manual QA** - plans, case design, regression and smoke cycles, defects tracked in Jira.
 _Runs in:_ [qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio), [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite)
@@ -72,7 +75,7 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
 <h2><img src="assets/icon-projects.svg" width="22" align="center" alt="" /> Work</h2>
 
 <div align="center">
-  <img src="assets/grid.svg" width="100%" alt="Four areas of work: manual QA, automation, API testing, data validation" />
+  <img src="assets/grid2.svg" width="100%" alt="Four areas of work: manual QA, automation, API testing, data validation" />
 </div>
 
 **Every repository, with the numbers it actually produced**
@@ -87,6 +90,8 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
 <img src="assets/divider.svg" width="100%" alt="" />
 
 <h2><img src="assets/icon-teaching.svg" width="22" align="center" alt="" /> Teaching</h2>
+
+<img src="assets/sec-teaching.svg" width="100%" alt="" />
 
 University course instructor at **SMART Center** since January 2025, in Ismailia and Arish, teaching computer science and information systems students.
 
@@ -116,5 +121,5 @@ The approach is the same in every topic: the rules first, one rule to a page, a 
 <img src="assets/divider-cool.svg" width="100%" alt="" />
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Open to QA engineering roles - nassernaser2418514@gmail.com - Zagazig, Egypt" />
+  <img src="assets/footer2.svg" width="100%" alt="Open to QA engineering roles - nassernaser2418514@gmail.com - Zagazig, Egypt" />
 </div>
