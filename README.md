@@ -1,31 +1,83 @@
-# Nasser Youssef
+<div align="center">
+  <img src="banner-nasser.png" alt="ENG Nasser Youssef - QA Engineer, Automation Tester, University Instructor" width="100%" />
+</div>
 
-QA Engineer and university course instructor, based in Zagazig, Egypt.
+<div align="center">
 
-I test web applications end to end, manual and automated, and I teach programming, databases and software engineering to computer science students at SMART Center.
+**ENG Nasser Youssef** - QA Engineer, Automation Tester and University Instructor
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00E5FF&center=true&vCenter=true&width=620&lines=QA+Engineer;Automation+Tester;University+Instructor" alt="QA Engineer, Automation Tester, University Instructor" />
+
+</div>
 
 ## What I do
 
-- **Test design and execution.** Functional, regression, integration and API testing, test case design, the defect life cycle, and test reporting a team can act on.
-- **Automation.** Selenium WebDriver suites in Python, wired into Jenkins so the regression run happens without me.
-- **Data.** SQL and MongoDB validation, so what the screen shows is checked against what the database actually holds.
+I test web applications end to end, manual and automated, and I teach programming, databases and software engineering to computer science students at SMART Center.
+
+- **Test design and execution** - functional, regression, integration and API testing, test case design, the defect life cycle, and test reporting a team can act on.
+- **Automation** - Selenium WebDriver suites in Python, wired into Jenkins so the regression run happens without me.
+- **Data** - SQL and MongoDB validation, so what the screen shows is checked against what the database actually holds.
 
 ## Stack
 
-Manual and automation testing · Selenium WebDriver · Postman · Jira · Jenkins · Git and GitHub · Python · Java · SQL · MongoDB · Agile · SDLC · STLC
+**Manual QA**
+
+![Manual Testing](https://img.shields.io/badge/Manual_Testing-0D1117?style=flat-square&logo=checkmarx&logoColor=00E5FF)
+![Test Case Design](https://img.shields.io/badge/Test_Case_Design-0D1117?style=flat-square)
+![Regression](https://img.shields.io/badge/Regression_Testing-0D1117?style=flat-square)
+![Jira](https://img.shields.io/badge/Jira-0D1117?style=flat-square&logo=jira&logoColor=00E5FF)
+
+**Automation**
+
+![Selenium](https://img.shields.io/badge/Selenium_WebDriver-0D1117?style=flat-square&logo=selenium&logoColor=00E5FF)
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00E5FF)
+![pytest](https://img.shields.io/badge/pytest-0D1117?style=flat-square&logo=pytest&logoColor=00E5FF)
+![Jenkins](https://img.shields.io/badge/Jenkins-0D1117?style=flat-square&logo=jenkins&logoColor=00E5FF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=00E5FF)
+
+**API and data**
+
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=00E5FF)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=00E5FF)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=00E5FF)
+![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=00E5FF)
+
+**Method**
+
+![Agile](https://img.shields.io/badge/Agile-0D1117?style=flat-square)
+![SDLC](https://img.shields.io/badge/SDLC-0D1117?style=flat-square)
+![STLC](https://img.shields.io/badge/STLC-0D1117?style=flat-square)
 
 ## Projects
 
-- **[qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio)** - a full manual test cycle on a public demo shop: test plan, 20 test cases, 5 bug reports and a smoke checklist.
+**Manual QA**
+- [qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio) - a full manual test cycle on a public demo shop: test plan, 20 test cases, 5 bug reports, smoke checklist.
+- [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite) - e-commerce test plan, 42 test cases, 8 defects.
+- [hospital-management-qa-suite](https://github.com/nasser-youssef/hospital-management-qa-suite) - 24 role-based cases across registration, appointments, records, billing and access control.
+- [fleet-delivery-tracking-qa-suite](https://github.com/nasser-youssef/fleet-delivery-tracking-qa-suite) - 22 cases built around shift, time zone and GPS-staleness boundaries.
 
-## Background
+**Automation**
+- [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite) - Selenium WebDriver and pytest, page object model, 8 tests green in GitHub Actions.
 
-- University Course Instructor, SMART Center, since January 2025 (Ismailia and Arish)
-- Freelance Software Test Engineer since 2023
-- B.Sc. Information Technology, Sinai University, graduating 2026
-- Diploma in Software Testing, Root Academy; Selenium WebDriver, Simplilearn; IT Automation with Python, Google Career Certificates
+**API**
+- [api-testing-postman](https://github.com/nasser-youssef/api-testing-postman) - Postman collection, 29 assertions including the failure cases, run by newman in CI.
 
-## Reach me
+**Database**
+- [sql-data-validation](https://github.com/nasser-youssef/sql-data-validation) - eight validation queries, each catching a specific data defect, run against seeded data in CI.
+
+## Teaching
+
+University course instructor at SMART Center since January 2025, teaching programming, database management systems, networking, software engineering and systems analysis to computer science and information systems students.
+
+The approach is the same in every topic: the rules first, one rule to a page, a worked example after each rule, and then the booklet problems. I record the walkthroughs so a student who misses a step can go back to it instead of starting over.
+
+## GitHub activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nasser-youssef&show_icons=true&hide_title=true&bg_color=0D1117&title_color=00E5FF&icon_color=FF2D95&text_color=E8F0F8&border_color=1F2A37" alt="GitHub stats" />
+</div>
+
+## Contact
 
 - Email: nassernaser2418514@gmail.com
 - Location: Zagazig, Egypt
