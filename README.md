@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="ENG Nasser Youssef - QA Engineer, Automation Tester, University Instructor" width="100%" />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
+  <img src="assets/banner-wine.svg" alt="ENG Nasser Youssef - QA Engineer, Automation Tester, University Instructor" width="100%" />
+</picture>
 </div>
 
 <div align="center">
@@ -10,11 +13,20 @@
 
 </div>
 
-<img src="assets/strip.svg" width="100%" alt="Selenium, pytest, Postman, SQL, MongoDB, Jenkins, GitHub Actions, axe-core, Jira, Python, Java, newman" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/strip.svg">
+  <img src="assets/strip-wine.svg" width="100%" alt="Selenium, pytest, Postman, SQL, MongoDB, Jenkins, GitHub Actions, axe-core, Jira, Python, Java, newman" />
+</picture>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider.svg">
+  <img src="assets/divider-wine.svg" width="100%" alt="" />
+</picture>
 
-<h2><img src="assets/icon-whatido.svg" width="22" align="center" alt="" /> What I do</h2>
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-whatido.svg">
+  <img src="assets/icon-whatido-wine.svg" width="22" align="center" alt="" />
+</picture> What I do</h2>
 
 I test web applications end to end, manual and automated, and I teach programming, databases, networking and software engineering at SMART Center. Every claim below ends in a link to the run that backs it.
 
@@ -25,12 +37,21 @@ I test web applications end to end, manual and automated, and I teach programmin
 - **Accessibility** - axe-core audits in a real browser against WCAG rules, with CI failing the build on any serious or critical violation. Checked in [accessibility-testing](https://github.com/nasser-youssef/accessibility-testing): 3 pages, 8 violations, 0 serious.
 
 <div align="center">
-  <img src="assets/flow.svg" width="100%" alt="How I test: design, automate, verify" />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow.svg">
+  <img src="assets/flow-wine.svg" width="100%" alt="How I test: design, automate, verify" />
+</picture>
 </div>
 
-<img src="assets/divider-warm.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-warm.svg">
+  <img src="assets/divider-warm-wine.svg" width="100%" alt="" />
+</picture>
 
-<h2><img src="assets/icon-stack.svg" width="22" align="center" alt="" /> Stack</h2>
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-stack.svg">
+  <img src="assets/icon-stack-wine.svg" width="22" align="center" alt="" />
+</picture> Stack</h2>
 
 **Manual QA** - plans, case design, regression and smoke cycles, defects tracked in Jira.
 _Runs in:_ [qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio), [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite)
@@ -63,12 +84,21 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
 ![SDLC](https://img.shields.io/badge/SDLC-0D1117?style=flat-square&logoColor=A855F7)
 ![STLC](https://img.shields.io/badge/STLC-0D1117?style=flat-square&logoColor=FF2D95)
 
-<img src="assets/divider-cool.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-cool.svg">
+  <img src="assets/divider-cool-wine.svg" width="100%" alt="" />
+</picture>
 
-<h2><img src="assets/icon-projects.svg" width="22" align="center" alt="" /> Work</h2>
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-projects.svg">
+  <img src="assets/icon-projects-wine.svg" width="22" align="center" alt="" />
+</picture> Work</h2>
 
 <div align="center">
-  <img src="assets/grid.svg" width="100%" alt="Four areas of work: manual QA, automation, API testing, data validation" />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grid.svg">
+  <img src="assets/grid-wine.svg" width="100%" alt="Four areas of work: manual QA, automation, API testing, data validation" />
+</picture>
 </div>
 
 **Every repository, with the numbers it actually produced**
@@ -80,9 +110,15 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
 - **[accessibility-testing](https://github.com/nasser-youssef/accessibility-testing)** - axe-core audit of the Sauce Demo shop in a real browser, gated in CI. 3 pages, 8 violations, 0 serious or critical, CI passing.
 - **[lms-qa-suite](https://github.com/nasser-youssef/lms-qa-suite)** - executed against the live Moodle 5.3 sandbox, named in the README with the date. 26 cases, 11 executed and passing, 15 designed.
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider.svg">
+  <img src="assets/divider-wine.svg" width="100%" alt="" />
+</picture>
 
-<h2><img src="assets/icon-teaching.svg" width="22" align="center" alt="" /> Teaching</h2>
+<h2><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-teaching.svg">
+  <img src="assets/icon-teaching-wine.svg" width="22" align="center" alt="" />
+</picture> Teaching</h2>
 
 University course instructor at **SMART Center** since January 2025, in Ismailia and Arish, teaching computer science and information systems students.
 
@@ -94,7 +130,10 @@ University course instructor at **SMART Center** since January 2025, in Ismailia
 
 The approach is the same in every topic: the rules first, one rule to a page, a worked example after each rule, then the problems that make a student use it. I record the walkthroughs so a student who misses a step can go back to that step instead of starting over.
 
-<img src="assets/divider-warm.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-warm.svg">
+  <img src="assets/divider-warm-wine.svg" width="100%" alt="" />
+</picture>
 
 <h2>Activity</h2>
 
@@ -109,8 +148,14 @@ The approach is the same in every topic: the rules first, one rule to a page, a 
 
 </div>
 
-<img src="assets/divider-cool.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-cool.svg">
+  <img src="assets/divider-cool-wine.svg" width="100%" alt="" />
+</picture>
 
 <div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Open to QA engineering roles - nassernaser2418514@gmail.com - Zagazig, Egypt" />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
+  <img src="assets/footer-wine.svg" width="100%" alt="Open to QA engineering roles - nassernaser2418514@gmail.com - Zagazig, Egypt" />
+</picture>
 </div>
