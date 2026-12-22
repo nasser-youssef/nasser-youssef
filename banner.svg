@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-label="ENG Nasser Youssef, QA Engineer, Automation Tester, University Instructor">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="55%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#12081A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#FF2D95;#00E5FF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#FF2D95">
+        <animate attributeName="stop-color" values="#FF2D95;#00E5FF;#FF2D95" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#00E5FF">
+        <animate attributeName="stop-color" values="#00E5FF;#FF2D95;#00E5FF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#141B26" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="340" fill="url(#bg)"/>
+  <rect width="1280" height="340" fill="url(#grid)" opacity="0.9"/>
+
+  <rect x="16" y="16" width="1248" height="308" fill="none" stroke="url(#accent)" stroke-width="2" rx="10"/>
+  <rect x="26" y="26" width="1228" height="288" fill="none" stroke="#16202C" stroke-width="1" rx="8"/>
+
+  <rect x="72" y="96" width="12" height="140" fill="url(#accent)" rx="6"/>
+
+  <text x="112" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#EAF2FA" filter="url(#glow)">ENG NASSER YOUSSEF</text>
+  <line x1="114" y1="186" x2="584" y2="186" stroke="url(#accent)" stroke-width="3"/>
+
+  <text x="114" y="228" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#00E5FF">QA Engineer   |   Automation Tester   |   University Instructor</text>
+  <text x="114" y="264" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#7E93A8">Manual testing  -  Selenium + Python  -  API  -  SQL &amp; MongoDB</text>
+
+  <rect x="0" y="0" width="220" height="340" fill="url(#scan)" opacity="0.35">
+    <animateTransform attributeName="transform" type="translate" values="-260 0; 1300 0" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <g stroke="#FF2D95" stroke-width="2" fill="none">
+    <path d="M40 40h34M40 40v34"/>
+    <path d="M1240 40h-34M1240 40v34"/>
+    <path d="M40 300h34M40 300v-34"/>
+    <path d="M1240 300h-34M1240 300v-34"/>
+  </g>
+</svg>
