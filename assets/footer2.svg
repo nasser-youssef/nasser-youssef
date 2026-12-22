@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-label="Open to QA engineering roles - nassernaser2418514@gmail.com - Zagazig, Egypt">
+<defs>
+  <linearGradient id="fo" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#00E5FF"/><stop offset="50%" stop-color="#A855F7"/><stop offset="100%" stop-color="#FF2D95"/>
+    <animate attributeName="x1" values="0;0.35;0" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="1;1.35;1" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="fsh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="50%" stop-color="#CFF8FF" stop-opacity="0.75"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="fgl"><stop offset="0%" stop-color="#A855F7" stop-opacity="0.30"/><stop offset="100%" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="159" rx="14" fill="#0A1018" stroke="url(#fo)" stroke-width="2"/>
+<ellipse cx="600" cy="80" rx="420" ry="90" fill="url(#fgl)"><animate attributeName="opacity" values="0.35;0.9;0.35" dur="6s" repeatCount="indefinite"/></ellipse>
+<text x="600" y="60" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="5" fill="url(#fo)">OPEN TO QA ENGINEERING ROLES</text>
+<rect x="330" y="76" width="540" height="2" fill="#A855F7" opacity="0.5"/>
+<rect x="330" y="75" width="120" height="4" fill="url(#fsh)">
+  <animate attributeName="x" values="330;750;330" dur="5s" repeatCount="indefinite"/>
+</rect>
+<text x="600" y="106" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="26" fill="#EAF4FB">nassernaser2418514@gmail.com</text>
+<text x="600" y="136" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="20" fill="#8FA6BC">Zagazig, Egypt  ·  available for remote and on-site</text>
+<circle cx="110" cy="80" r="5" fill="#00E5FF"><animate attributeName="opacity" values="1;0.15;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="1090" cy="80" r="5" fill="#FF2D95"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.6s" repeatCount="indefinite"/></circle>
+</svg>

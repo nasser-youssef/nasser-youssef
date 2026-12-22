@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 420" width="1180" height="420" role="img" aria-label="Four areas of work: manual QA, automation, API testing, data validation">
+<rect width="1180" height="420" fill="none"/>
+<g transform="translate(10,10)">
+  <rect width="560" height="190" rx="16" fill="#0E1521" stroke="#00E5FF" stroke-width="1.6" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.9;0.35" dur="5s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="556" height="186" rx="14" fill="none" stroke="#7CFF6B" stroke-width="2.4" stroke-dasharray="30 230" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1484" dur="5.5s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="30" y="46" width="8" height="98" rx="4" fill="#00E5FF">
+    <animate attributeName="height" values="74;98;74" dur="6s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="62" y="72" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" letter-spacing="4" fill="#00E5FF">TEST DESIGN + EXECUTION</text>
+  <text x="62" y="136" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#EAF4FB">Manual QA</text>
+</g>
+<g transform="translate(610,10)">
+  <rect width="560" height="190" rx="16" fill="#0E1521" stroke="#FF2D95" stroke-width="1.6" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.9;0.35" dur="5s" begin="1.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="556" height="186" rx="14" fill="none" stroke="#A855F7" stroke-width="2.4" stroke-dasharray="30 230" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1484" dur="5.5s" begin="1.4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="30" y="46" width="8" height="98" rx="4" fill="#FF2D95">
+    <animate attributeName="height" values="74;98;74" dur="6s" begin="1.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="62" y="72" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" letter-spacing="4" fill="#FF2D95">SELENIUM + PYTEST + CI</text>
+  <text x="62" y="136" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#EAF4FB">Automation</text>
+</g>
+<g transform="translate(10,220)">
+  <rect width="560" height="190" rx="16" fill="#0E1521" stroke="#A855F7" stroke-width="1.6" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.9;0.35" dur="5s" begin="2.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="556" height="186" rx="14" fill="none" stroke="#00E5FF" stroke-width="2.4" stroke-dasharray="30 230" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1484" dur="5.5s" begin="2.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="30" y="46" width="8" height="98" rx="4" fill="#A855F7">
+    <animate attributeName="height" values="74;98;74" dur="6s" begin="2.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="62" y="72" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" letter-spacing="4" fill="#A855F7">POSTMAN + NEWMAN</text>
+  <text x="62" y="136" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#EAF4FB">API Testing</text>
+</g>
+<g transform="translate(610,220)">
+  <rect width="560" height="190" rx="16" fill="#0E1521" stroke="#7CFF6B" stroke-width="1.6" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.9;0.35" dur="5s" begin="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="2" y="2" width="556" height="186" rx="14" fill="none" stroke="#FFB020" stroke-width="2.4" stroke-dasharray="30 230" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="0;-1484" dur="5.5s" begin="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="30" y="46" width="8" height="98" rx="4" fill="#7CFF6B">
+    <animate attributeName="height" values="74;98;74" dur="6s" begin="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="62" y="72" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" letter-spacing="4" fill="#7CFF6B">SQL ON THE REAL DATA</text>
+  <text x="62" y="136" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#EAF4FB">Data Validation</text>
+</g>
+</svg>
