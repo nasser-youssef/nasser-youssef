@@ -22,6 +22,10 @@ I test web applications end to end, manual and automated, and I teach programmin
 - **Automation** - Selenium WebDriver suites in Python, wired into Jenkins so the regression run happens without me.
 - **Data** - SQL and MongoDB validation, so what the screen shows is checked against what the database actually holds.
 
+<div align="center">
+  <img src="flow.svg" width="100%" alt="How I test: design, automate, verify" />
+</div>
+
 <img src="divider.svg" width="100%" alt="" />
 
 <h2><img src="icon-stack.svg" width="22" align="center" alt="" /> Stack</h2>
@@ -56,22 +60,28 @@ I test web applications end to end, manual and automated, and I teach programmin
 
 <img src="divider.svg" width="100%" alt="" />
 
-<h2><img src="icon-projects.svg" width="22" align="center" alt="" /> Projects</h2>
+<h2><img src="icon-projects.svg" width="22" align="center" alt="" /> Work</h2>
 
-**Manual QA**
-- [qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio) - a full manual test cycle on a public demo shop: test plan, 20 test cases, 5 bug reports, smoke checklist.
-- [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite) - e-commerce test plan, 42 test cases, 8 defects.
-- [hospital-management-qa-suite](https://github.com/nasser-youssef/hospital-management-qa-suite) - 24 role-based cases across registration, appointments, records, billing and access control.
-- [fleet-delivery-tracking-qa-suite](https://github.com/nasser-youssef/fleet-delivery-tracking-qa-suite) - 22 cases built around shift, time zone and GPS-staleness boundaries.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/nasser-youssef/qa-testing-portfolio"><img src="card-manual.svg" width="100%" alt="Manual QA: qa-testing-portfolio" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/nasser-youssef/ecommerce-qa-suite"><img src="card-automation.svg" width="100%" alt="Automation: ecommerce-qa-suite" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/nasser-youssef/api-testing-postman"><img src="card-api.svg" width="100%" alt="API: api-testing-postman" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/nasser-youssef/sql-data-validation"><img src="card-db.svg" width="100%" alt="Database: sql-data-validation" /></a>
+    </td>
+  </tr>
+</table>
 
-**Automation**
-- [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite) - Selenium WebDriver and pytest, page object model, 8 tests green in GitHub Actions.
-
-**API**
-- [api-testing-postman](https://github.com/nasser-youssef/api-testing-postman) - Postman collection, 29 assertions including the failure cases, run by newman in CI.
-
-**Database**
-- [sql-data-validation](https://github.com/nasser-youssef/sql-data-validation) - eight validation queries, each catching a specific data defect, run against seeded data in CI.
+**Also published:** [hospital-management-qa-suite](https://github.com/nasser-youssef/hospital-management-qa-suite) · [fleet-delivery-tracking-qa-suite](https://github.com/nasser-youssef/fleet-delivery-tracking-qa-suite) · [lms-qa-suite](https://github.com/nasser-youssef/lms-qa-suite)
 
 <img src="divider.svg" width="100%" alt="" />
 
@@ -98,7 +108,6 @@ The approach is the same in every topic: the rules first, one rule to a page, a 
 
 <img src="divider.svg" width="100%" alt="" />
 
-<h2>Contact</h2>
-
-- Email: nassernaser2418514@gmail.com
-- Location: Zagazig, Egypt
+<div align="center">
+  <img src="footer.svg" width="100%" alt="Open to QA engineering roles - nassernaser2418514@gmail.com - Zagazig, Egypt" />
+</div>
