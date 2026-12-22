@@ -44,6 +44,51 @@ I test web applications end to end, manual and automated, and I teach programmin
 <img src="assets/sec-stack.svg" width="100%" alt="" />
 
 **Manual QA** - plans, case design, regression and smoke cycles, defects tracked in Jira.
+  <img src="assets/hero2.svg" alt="ENG Nasser Youssef - QA Engineer, Automation Tester, University Instructor" width="100%" />
+</div>
+
+<div align="center">
+
+**ENG Nasser Youssef** - QA Engineer, Automation Tester and University Instructor
+
+<div align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal printing the four suites as they actually ran: pytest 8 passed, newman 12 requests 29 assertions 0 failures, validate.py 8 of 8 checks ok, axe audit 3 pages 0 serious violations" />
+</div>
+
+
+</div>
+
+<img src="assets/strip.svg" width="100%" alt="Selenium, pytest, Postman, SQL, MongoDB, Jenkins, GitHub Actions, axe-core, Jira, Python, Java, newman" />
+
+<img src="assets/beam-a.svg" width="100%" alt="" />
+
+<div align="center">
+  <img src="assets/band.svg" width="100%" alt="42 test cases designed, 8 defects logged, 29 API assertions, 8 SQL checks, 0 serious accessibility issues, 4 CI pipelines green" />
+</div>
+
+<h2><img src="assets/icon-whatido.svg" width="22" align="center" alt="" /> What I do</h2>
+
+<img src="assets/sec-whatido.svg" width="100%" alt="" />
+
+I test web applications end to end, manual and automated, and I teach programming, databases, networking and software engineering at SMART Center. Every claim below ends in a link to the run that backs it.
+
+- **Manual test design** - a test plan, cases with steps and expected results, a smoke checklist, and defect reports a developer can act on without asking me anything. Checked in [qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio): 20 cases executed on Sauce Demo, 5 defects written up.
+- **Automation** - Selenium WebDriver with pytest and page objects, headless in GitHub Actions, so the regression run happens without me. Checked in [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite): 8 tests, green.
+- **API testing** - Postman collections that assert status codes, response contracts and field-level behaviour, executed by newman. Checked in [api-testing-postman](https://github.com/nasser-youssef/api-testing-postman): 12 requests, 29 assertions, 0 failures.
+- **Data validation** - SQL that catches what the screen hides: orphan rows, duplicates, totals that do not reconcile, orders dated before their customer existed. Checked in [sql-data-validation](https://github.com/nasser-youssef/sql-data-validation): 8 queries, 8 checks passing.
+- **Accessibility** - axe-core audits in a real browser against WCAG rules, with CI failing the build on any serious or critical violation. Checked in [accessibility-testing](https://github.com/nasser-youssef/accessibility-testing): 3 pages, 8 violations, 0 serious.
+
+<div align="center">
+  <img src="assets/flow.svg" width="100%" alt="How I test: design, automate, verify" />
+</div>
+
+<img src="assets/beam-b.svg" width="100%" alt="" />
+
+<h2><img src="assets/icon-stack.svg" width="22" align="center" alt="" /> Stack</h2>
+
+<img src="assets/sec-stack.svg" width="100%" alt="" />
+
+**Manual QA** - plans, case design, regression and smoke cycles, defects tracked in Jira.
 _Runs in:_ [qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio), [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite)
 
 ![Manual Testing](https://img.shields.io/badge/Manual_Testing-0D1117?style=flat-square&logo=checkmarx&logoColor=00E5FF)
@@ -126,6 +171,12 @@ University course instructor at **SMART Center** since January 2025, in Ismailia
 - <img src="assets/pulse.svg" width="12" align="center" alt="" /> **Systems analysis** - requirements gathering, use cases, data flow and ER modelling, and turning them into a design a developer can build from.
 
 The approach is the same in every topic: the rules first, one rule to a page, a worked example after each rule, then the problems that make a student use it. I record the walkthroughs so a student who misses a step can go back to that step instead of starting over.
+
+<p align="center">
+  <img src="nasser-classroom.gif" width="360" alt="Nasser Youssef teaching a class at SMART Center" />
+  <br />
+  <sub><b>In the classroom</b> - a live session at SMART Center. <a href="nasser-classroom.mp4">Full clip, 18 seconds</a></sub>
+</p>
 
 <img src="assets/beam-b.svg" width="100%" alt="" />
 
