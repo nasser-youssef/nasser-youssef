@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="ENG Nasser Youssef - QA Engineer, Automation Tester, University Instructor" width="100%" />
+  <img src="assets/hero.svg" alt="ENG Nasser Youssef - QA Engineer, Automation Tester, University Instructor" width="100%" />
 </div>
 
 <div align="center">
@@ -13,6 +13,10 @@
 <img src="assets/strip.svg" width="100%" alt="Selenium, pytest, Postman, SQL, MongoDB, Jenkins, GitHub Actions, axe-core, Jira, Python, Java, newman" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+  <img src="assets/band.svg" width="100%" alt="42 test cases designed, 8 defects logged, 29 API assertions, 8 SQL checks, 0 serious accessibility issues, 4 CI pipelines green" />
+</div>
 
 <h2><img src="assets/icon-whatido.svg" width="22" align="center" alt="" /> What I do</h2>
 
