@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="42 test cases designed, 8 defects logged, 29 API assertions, 8 SQL checks, 0 serious accessibility issues, 4 CI pipelines green">
+<defs>
+  <linearGradient id="bsw" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#00E5FF" stop-opacity="0"/><stop offset="50%" stop-color="#A855F7" stop-opacity="0.30"/><stop offset="100%" stop-color="#FF2D95" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="180" rx="16" fill="#080B11"/>
+<g>
+  <rect x="8" y="26" width="184" height="128" rx="12" fill="#0E1521" stroke="#00E5FF" stroke-width="1.4" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="4.5s" begin="0.0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="100" y="86" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#00E5FF">
+    42
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="4.5s" begin="0.0s" repeatCount="indefinite"/>
+  </text>
+  <text x="100" y="112" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#EAF4FB">test cases designed</text>
+  <text x="100" y="134" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#8FA6BC">ecommerce suite</text>
+</g><g>
+  <rect x="208" y="26" width="184" height="128" rx="12" fill="#0E1521" stroke="#FF2D95" stroke-width="1.4" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="4.5s" begin="0.45s" repeatCount="indefinite"/>
+  </rect>
+  <text x="300" y="86" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#FF2D95">
+    8
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="4.5s" begin="0.45s" repeatCount="indefinite"/>
+  </text>
+  <text x="300" y="112" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#EAF4FB">defects logged</text>
+  <text x="300" y="134" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#8FA6BC">with severity and steps</text>
+</g><g>
+  <rect x="408" y="26" width="184" height="128" rx="12" fill="#0E1521" stroke="#A855F7" stroke-width="1.4" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="4.5s" begin="0.9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="500" y="86" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#A855F7">
+    29
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="4.5s" begin="0.9s" repeatCount="indefinite"/>
+  </text>
+  <text x="500" y="112" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#EAF4FB">API assertions</text>
+  <text x="500" y="134" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#8FA6BC">0 failures</text>
+</g><g>
+  <rect x="608" y="26" width="184" height="128" rx="12" fill="#0E1521" stroke="#7CFF6B" stroke-width="1.4" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="4.5s" begin="1.35s" repeatCount="indefinite"/>
+  </rect>
+  <text x="700" y="86" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#7CFF6B">
+    8
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="4.5s" begin="1.35s" repeatCount="indefinite"/>
+  </text>
+  <text x="700" y="112" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#EAF4FB">SQL checks</text>
+  <text x="700" y="134" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#8FA6BC">data defects caught</text>
+</g><g>
+  <rect x="808" y="26" width="184" height="128" rx="12" fill="#0E1521" stroke="#FFB020" stroke-width="1.4" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="4.5s" begin="1.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="900" y="86" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#FFB020">
+    0
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="4.5s" begin="1.8s" repeatCount="indefinite"/>
+  </text>
+  <text x="900" y="112" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#EAF4FB">serious a11y issues</text>
+  <text x="900" y="134" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#8FA6BC">3 pages audited</text>
+</g><g>
+  <rect x="1008" y="26" width="184" height="128" rx="12" fill="#0E1521" stroke="#4D7CFE" stroke-width="1.4" stroke-opacity="0.55">
+    <animate attributeName="stroke-opacity" values="0.35;0.95;0.35" dur="4.5s" begin="2.25s" repeatCount="indefinite"/>
+  </rect>
+  <text x="1100" y="86" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#4D7CFE">
+    4
+    <animate attributeName="opacity" values="0.55;1;0.55" dur="4.5s" begin="2.25s" repeatCount="indefinite"/>
+  </text>
+  <text x="1100" y="112" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="14" fill="#EAF4FB">CI pipelines green</text>
+  <text x="1100" y="134" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="12" fill="#8FA6BC">on every push</text>
+</g>
+<rect x="0" y="0" width="260" height="180" fill="url(#bsw)" opacity="0.8">
+  <animate attributeName="x" values="-260;1200" dur="8s" repeatCount="indefinite"/>
+</rect>
+</svg>
