@@ -104,6 +104,10 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
   <a href="https://github.com/nasser-youssef/performance-testing-k6"><img src="work-performance-testing-k6.svg" width="48%" alt="performance-testing-k6 - 9,177 requests, p95 84 ms, 0% failed" /></a> <a href="https://github.com/nasser-youssef/mongodb-data-validation"><img src="work-mongodb-data-validation.svg" width="48%" alt="mongodb-data-validation - 8 checks, all passing" /></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/nasser-youssef/api-security-testing-suite"><img src="work-api-security-testing-suite.svg" width="48%" alt="api-security-testing-suite - 8 findings, 13 cases, 1 critical" /></a> <a href="https://github.com/nasser-youssef/container-security-qa-suite"><img src="work-container-security-qa-suite.svg" width="48%" alt="container-security-qa-suite - 21 findings, 0 lint findings, 0 critical or high" /></a>
+</p>
+
 <img src="assets/beam-a.svg" width="100%" alt="" />
 
 <img src="assets/beam-b.svg" width="100%" alt="" />

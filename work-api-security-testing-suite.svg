@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200" role="img" aria-label="api-security-testing-suite">
+  <defs>
+    <linearGradient id="w11" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00E5FF"/><stop offset="100%" stop-color="#FF2D95"/>
+    </linearGradient>
+    <linearGradient id="w11b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1220"/><stop offset="100%" stop-color="#12081A"/>
+    </linearGradient>
+  </defs>
+  <rect width="440" height="200" rx="16" fill="url(#w11b)"/>
+  <rect x="0.5" y="0.5" width="439" height="199" rx="15.5" fill="none" stroke="#1F2A37"/>
+  <rect x="0.5" y="0.5" width="439" height="199" rx="15.5" fill="none" stroke="url(#w11)" stroke-opacity="0.45"/>
+  <rect x="24" y="26" width="44" height="4" rx="2" fill="url(#w11)"/>
+  <circle cx="414" cy="28" r="4" fill="#FF2D95"/>
+  <text x="24" y="72" font-family="Consolas, Menlo, monospace" font-size="17" font-weight="700" fill="#00E5FF">api-security-testing-suite</text>
+  <text x="24" y="100" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB3C8">Vulnerable target plus exploit tests:</text>
+  <text x="24" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#9FB3C8">every finding green once hardened.</text>
+  <rect x="24.0" y="141" width="90.0" height="26" rx="13" fill="#111A26" stroke="#243244"/>
+  <text x="34.0" y="159" font-family="Consolas, Menlo, monospace" font-size="12" fill="#FF2D95">8 findings</text>
+  <rect x="122.0" y="141" width="76.0" height="26" rx="13" fill="#111A26" stroke="#243244"/>
+  <text x="132.0" y="159" font-family="Consolas, Menlo, monospace" font-size="12" fill="#00E5FF">13 cases</text>
+  <rect x="206.0" y="141" width="90.0" height="26" rx="13" fill="#111A26" stroke="#243244"/>
+  <text x="216.0" y="159" font-family="Consolas, Menlo, monospace" font-size="12" fill="#A855F7">1 critical</text>
+  <text x="416" y="186" font-family="Consolas, Menlo, monospace" font-size="11" fill="#4E6379" text-anchor="end">github.com/nasser-youssef</text>
+</svg>
