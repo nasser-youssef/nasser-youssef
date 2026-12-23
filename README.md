@@ -85,7 +85,11 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
 **Every repository, with the numbers it actually produced**
 
 <p align="center">
-  <a href="https://github.com/nasser-youssef/ecommerce-qa-suite"><img src="work-ecommerce-qa-suite.svg" width="48%" alt="ecommerce-qa-suite - 42 cases, 8 defects, 8 automated tests green" /></a> <a href="https://github.com/nasser-youssef/qa-testing-portfolio"><img src="work-qa-testing-portfolio.svg" width="48%" alt="qa-testing-portfolio - 20 cases executed, 5 defects" /></a>
+  <a href="https://github.com/nasser-youssef/fleet-delivery-tracking-qa-suite"><img src="work-fleet-delivery-tracking-qa-suite.svg" width="48%" alt="fleet-delivery-tracking-qa-suite - 86 API cases, 14 defects, 70 passing" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/nasser-youssef/ecommerce-qa-suite"><img src="work-ecommerce-qa-suite.svg" width="48%" alt="ecommerce-qa-suite - 42 cases, 9 defects, 39 automated tests" /></a> <a href="https://github.com/nasser-youssef/qa-testing-portfolio"><img src="work-qa-testing-portfolio.svg" width="48%" alt="qa-testing-portfolio - 20 cases executed, 5 defects" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/nasser-youssef/api-testing-postman"><img src="work-api-testing-postman.svg" width="48%" alt="api-testing-postman - 12 requests, 29 assertions, 0 failures" /></a> <a href="https://github.com/nasser-youssef/sql-data-validation"><img src="work-sql-data-validation.svg" width="48%" alt="sql-data-validation - 8 queries, 8 checks passing" /></a>
@@ -94,7 +98,7 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
   <a href="https://github.com/nasser-youssef/accessibility-testing"><img src="work-accessibility-testing.svg" width="48%" alt="accessibility-testing - 3 pages, 8 violations, 0 serious" /></a> <a href="https://github.com/nasser-youssef/lms-qa-suite"><img src="work-lms-qa-suite.svg" width="48%" alt="lms-qa-suite - 26 cases, 11 executed and passing" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/nasser-youssef/hospital-management-qa-suite"><img src="work-hospital-management-qa-suite.svg" width="48%" alt="hospital-management-qa-suite - 17 of 17 tests passed, 2 defects reproduced" /></a> <a href="https://github.com/nasser-youssef/java-api-test-suite"><img src="work-java-api-test-suite.svg" width="48%" alt="java-api-test-suite - 7 tests, 7 passed, Java 21" /></a>
+  <a href="https://github.com/nasser-youssef/hospital-management-qa-suite"><img src="work-hospital-management-qa-suite.svg" width="48%" alt="hospital-management-qa-suite - 17 of 17 tests passed, 2 defects reproduced" /></a> <a href="https://github.com/nasser-youssef/java-api-test-suite"><img src="work-java-api-test-suite.svg" width="48%" alt="java-api-test-suite - 54 tests, 54 passed, Java 21" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/nasser-youssef/performance-testing-k6"><img src="work-performance-testing-k6.svg" width="48%" alt="performance-testing-k6 - 9,177 requests, p95 84 ms, 0% failed" /></a> <a href="https://github.com/nasser-youssef/mongodb-data-validation"><img src="work-mongodb-data-validation.svg" width="48%" alt="mongodb-data-validation - 8 checks, all passing" /></a>
