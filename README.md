@@ -44,51 +44,6 @@ I test web applications end to end, manual and automated, and I teach programmin
 <img src="assets/sec-stack.svg" width="100%" alt="" />
 
 **Manual QA** - plans, case design, regression and smoke cycles, defects tracked in Jira.
-  <img src="assets/hero2.svg" alt="ENG Nasser Youssef - QA Engineer, Automation Tester, University Instructor" width="100%" />
-</div>
-
-<div align="center">
-
-**ENG Nasser Youssef** - QA Engineer, Automation Tester and University Instructor
-
-<div align="center">
-  <img src="assets/terminal.svg" width="100%" alt="Terminal printing the four suites as they actually ran: pytest 8 passed, newman 12 requests 29 assertions 0 failures, validate.py 8 of 8 checks ok, axe audit 3 pages 0 serious violations" />
-</div>
-
-
-</div>
-
-<img src="assets/strip.svg" width="100%" alt="Selenium, pytest, Postman, SQL, MongoDB, Jenkins, GitHub Actions, axe-core, Jira, Python, Java, newman" />
-
-<img src="assets/beam-a.svg" width="100%" alt="" />
-
-<div align="center">
-  <img src="assets/band.svg" width="100%" alt="42 test cases designed, 8 defects logged, 29 API assertions, 8 SQL checks, 0 serious accessibility issues, 4 CI pipelines green" />
-</div>
-
-<h2><img src="assets/icon-whatido.svg" width="22" align="center" alt="" /> What I do</h2>
-
-<img src="assets/sec-whatido.svg" width="100%" alt="" />
-
-I test web applications end to end, manual and automated, and I teach programming, databases, networking and software engineering at SMART Center. Every claim below ends in a link to the run that backs it.
-
-- **Manual test design** - a test plan, cases with steps and expected results, a smoke checklist, and defect reports a developer can act on without asking me anything. Checked in [qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio): 20 cases executed on Sauce Demo, 5 defects written up.
-- **Automation** - Selenium WebDriver with pytest and page objects, headless in GitHub Actions, so the regression run happens without me. Checked in [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite): 8 tests, green.
-- **API testing** - Postman collections that assert status codes, response contracts and field-level behaviour, executed by newman. Checked in [api-testing-postman](https://github.com/nasser-youssef/api-testing-postman): 12 requests, 29 assertions, 0 failures.
-- **Data validation** - SQL that catches what the screen hides: orphan rows, duplicates, totals that do not reconcile, orders dated before their customer existed. Checked in [sql-data-validation](https://github.com/nasser-youssef/sql-data-validation): 8 queries, 8 checks passing.
-- **Accessibility** - axe-core audits in a real browser against WCAG rules, with CI failing the build on any serious or critical violation. Checked in [accessibility-testing](https://github.com/nasser-youssef/accessibility-testing): 3 pages, 8 violations, 0 serious.
-
-<div align="center">
-  <img src="assets/flow.svg" width="100%" alt="How I test: design, automate, verify" />
-</div>
-
-<img src="assets/beam-b.svg" width="100%" alt="" />
-
-<h2><img src="assets/icon-stack.svg" width="22" align="center" alt="" /> Stack</h2>
-
-<img src="assets/sec-stack.svg" width="100%" alt="" />
-
-**Manual QA** - plans, case design, regression and smoke cycles, defects tracked in Jira.
 _Runs in:_ [qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio), [ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite)
 
 ![Manual Testing](https://img.shields.io/badge/Manual_Testing-0D1117?style=flat-square&logo=checkmarx&logoColor=00E5FF)
@@ -129,12 +84,21 @@ _Runs in:_ [api-testing-postman](https://github.com/nasser-youssef/api-testing-p
 
 **Every repository, with the numbers it actually produced**
 
-- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **[ecommerce-qa-suite](https://github.com/nasser-youssef/ecommerce-qa-suite)** - manual cycle plus a Selenium and pytest framework with page objects, against the Sauce Demo store. 42 cases (20 executed: 15 pass, 5 fail), 8 defects, 8 automated tests, CI passing.
-- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **[qa-testing-portfolio](https://github.com/nasser-youssef/qa-testing-portfolio)** - the manual cycle on its own: test plan, cases, bug reports, smoke checklist. 20 cases executed (15 pass, 5 fail), 5 defects.
-- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **[api-testing-postman](https://github.com/nasser-youssef/api-testing-postman)** - Postman collection with field-level assertions on JSONPlaceholder, run by newman. 12 requests, 29 assertions, 0 failures, 75 ms average, CI passing.
-- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **[sql-data-validation](https://github.com/nasser-youssef/sql-data-validation)** - eight queries that each catch one data defect, with seed data built to trip them. 8 queries, 8 checks pass, CI passing.
-- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **[accessibility-testing](https://github.com/nasser-youssef/accessibility-testing)** - axe-core audit of the Sauce Demo shop in a real browser, gated in CI. 3 pages, 8 violations, 0 serious or critical, CI passing.
-- <img src="assets/pulse.svg" width="12" align="center" alt="" /> **[lms-qa-suite](https://github.com/nasser-youssef/lms-qa-suite)** - executed against the live Moodle 5.3 sandbox, named in the README with the date. 26 cases, 11 executed and passing, 15 designed.
+<p align="center">
+  <a href="https://github.com/nasser-youssef/ecommerce-qa-suite"><img src="work-ecommerce-qa-suite.svg" width="48%" alt="ecommerce-qa-suite - 42 cases, 8 defects, 8 automated tests green" /></a> <a href="https://github.com/nasser-youssef/qa-testing-portfolio"><img src="work-qa-testing-portfolio.svg" width="48%" alt="qa-testing-portfolio - 20 cases executed, 5 defects" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/nasser-youssef/api-testing-postman"><img src="work-api-testing-postman.svg" width="48%" alt="api-testing-postman - 12 requests, 29 assertions, 0 failures" /></a> <a href="https://github.com/nasser-youssef/sql-data-validation"><img src="work-sql-data-validation.svg" width="48%" alt="sql-data-validation - 8 queries, 8 checks passing" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/nasser-youssef/accessibility-testing"><img src="work-accessibility-testing.svg" width="48%" alt="accessibility-testing - 3 pages, 8 violations, 0 serious" /></a> <a href="https://github.com/nasser-youssef/lms-qa-suite"><img src="work-lms-qa-suite.svg" width="48%" alt="lms-qa-suite - 26 cases, 11 executed and passing" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/nasser-youssef/hospital-management-qa-suite"><img src="work-hospital-management-qa-suite.svg" width="48%" alt="hospital-management-qa-suite - 17 of 17 tests passed, 2 defects reproduced" /></a> <a href="https://github.com/nasser-youssef/java-api-test-suite"><img src="work-java-api-test-suite.svg" width="48%" alt="java-api-test-suite - 7 tests, 7 passed, Java 21" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/nasser-youssef/performance-testing-k6"><img src="work-performance-testing-k6.svg" width="48%" alt="performance-testing-k6 - 9,177 requests, p95 84 ms, 0% failed" /></a> <a href="https://github.com/nasser-youssef/mongodb-data-validation"><img src="work-mongodb-data-validation.svg" width="48%" alt="mongodb-data-validation - 8 checks, all passing" /></a>
+</p>
 
 <img src="assets/beam-a.svg" width="100%" alt="" />
 
@@ -173,7 +137,7 @@ University course instructor at **SMART Center** since January 2025, in Ismailia
 The approach is the same in every topic: the rules first, one rule to a page, a worked example after each rule, then the problems that make a student use it. I record the walkthroughs so a student who misses a step can go back to that step instead of starting over.
 
 <p align="center">
-  <img src="nasser-classroom.gif" width="360" alt="Nasser Youssef teaching a class at SMART Center" />
+  <img src="nasser-classroom.gif" width="520" alt="Nasser Youssef teaching a class at SMART Center, students seated at the board" />
   <br />
   <sub><b>In the classroom</b> - a live session at SMART Center. <a href="nasser-classroom.mp4">Full clip, 18 seconds</a></sub>
 </p>
